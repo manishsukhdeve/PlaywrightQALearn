@@ -1,5 +1,5 @@
 // import { test, expect } from '@playwright/test'
-import { test } from '../fixture/loginFixture'
+import { test } from '../Chapter20/fixture/loginFixture'
 
 test('Click Project', async ({ loggedInPage }) => {
 
